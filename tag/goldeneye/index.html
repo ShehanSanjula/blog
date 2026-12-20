@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob: 'unsafe-inline' 'unsafe-eval'; object-src 'none'; base-uri 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
@@ -8,12 +10,16 @@
     <meta name="HandheldFriendly" content="True" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <link rel="preload" href="/blog/assets/css/app.css?v=cdbe8c64a5" as="style" />
-    <link rel="preload" href="/blog/assets/js/manifest.js?v=cdbe8c64a5" as="script" />
-    <link rel="preload" href="/blog/assets/js/vendor.js?v=cdbe8c64a5" as="script" />
-    <link rel="preload" href="/blog/assets/js/app.js?v=cdbe8c64a5" as="script" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" />
 
-      <link rel="preload" href="/blog/assets/css/listing.css?v=cdbe8c64a5" as="style" />
+    <link rel="preload" href="/blog/assets/css/app.css?v=IYOAC_M0sCPXVHZs" as="style" />
+    <link rel="preload" href="/blog/assets/js/manifest.js?v=AxY3aMqVGv4fO9OY" as="script" />
+    <link rel="preload" href="/blog/assets/js/vendor.js?v=G5tqcFLTpjcUX-cZ" as="script" />
+    <link rel="preload" href="/blog/assets/js/app.js?v=GnUCqDj_N1r-aXna" as="script" />
+
+      <link rel="preload" href="/blog/assets/css/listing.css?v=0Mzu_FxVGcJWO1j_" as="style" />
 
 
     <style>
@@ -26,8 +32,8 @@
         font-weight: 400;
         font-display: swap;
         src: local('SourceSansPro-Regular'),
-            url("/blog/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff2?v=cdbe8c64a5") format('woff2'),
-            url("/blog/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff?v=cdbe8c64a5") format('woff');
+            url("/blog/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff2?v=qZUPpcqc9HBydwkA") format('woff2'),
+            url("/blog/assets/fonts/source-sans-pro/latin/source-sans-pro-regular.woff?v=ODme_nB6j_wSNZoA") format('woff');
       }
 
       /* source-sans-pro-600 */
@@ -37,8 +43,8 @@
         font-weight: 600;
         font-display: swap;
         src: local('SourceSansPro-SemiBold'),
-            url("/blog/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff2?v=cdbe8c64a5") format('woff2'),
-            url("/blog/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff?v=cdbe8c64a5") format('woff');
+            url("/blog/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff2?v=77PNxeRYL9Z9_6tv") format('woff2'),
+            url("/blog/assets/fonts/source-sans-pro/latin/source-sans-pro-600.woff?v=wI76kXgYZdGi6fyw") format('woff');
       }
 
       /* source-sans-pro-700 */
@@ -48,8 +54,8 @@
         font-weight: 700;
         font-display: swap;
         src: local('SourceSansPro-Bold'),
-            url("/blog/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff2?v=cdbe8c64a5") format('woff2'),
-            url("/blog/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff?v=cdbe8c64a5") format('woff');
+            url("/blog/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff2?v=JPfjl_rseeYsN_8v") format('woff2'),
+            url("/blog/assets/fonts/source-sans-pro/latin/source-sans-pro-700.woff?v=2N0N5jgpPrYtuhWm") format('woff');
       }
 
       /* iconmoon */
@@ -58,23 +64,24 @@
         font-weight: normal;
         font-style: normal;
         font-display: swap;
-        src: url("/blog/assets/fonts/icomoon/icomoon.eot?101fc3?v=cdbe8c64a5");
-        src: url("/blog/assets/fonts/icomoon/icomoon.eot?101fc3?v=cdbe8c64a5#iefix") format('embedded-opentype'),
-        url("/blog/assets/fonts/icomoon/icomoon.ttf?101fc3?v=cdbe8c64a5") format('truetype'),
-        url("/blog/assets/fonts/icomoon/icomoon.woff?101fc3?v=cdbe8c64a5") format('woff'),
-        url("/blog/assets/fonts/icomoon/icomoon.svg?101fc3?v=cdbe8c64a5#icomoon") format('svg');
+        src: url("/blog/assets/fonts/icomoon/icomoon.eot?101fc3?v=1b4593da53");
+        src: url("/blog/assets/fonts/icomoon/icomoon.eot?101fc3?v=1b4593da53#iefix") format('embedded-opentype'),
+        url("/blog/assets/fonts/icomoon/icomoon.ttf?101fc3?v=1b4593da53") format('truetype'),
+        url("/blog/assets/fonts/icomoon/icomoon.woff?101fc3?v=1b4593da53") format('woff'),
+        url("/blog/assets/fonts/icomoon/icomoon.svg?101fc3?v=1b4593da53#icomoon") format('svg');
       }
     </style>
 
-    <link rel="stylesheet" type="text/css" href="/blog/assets/css/app.css?v=cdbe8c64a5" media="screen" />
+    <link rel="stylesheet" type="text/css" href="/blog/assets/css/app.css?v=IYOAC_M0sCPXVHZs" media="screen" />
 
-      <link rel="stylesheet" type="text/css" href="/blog/assets/css/listing.css?v=cdbe8c64a5" media="screen" />
+      <link rel="stylesheet" type="text/css" href="/blog/assets/css/listing.css?v=0Mzu_FxVGcJWO1j_" media="screen" />
 
 
     
 
     <link rel="icon" href="https://shehansanjula.github.io/blog/content/images/size/w256h256/2021/07/shehan_logo_60px-3.png" type="image/png">
     <link rel="canonical" href="https://shehansanjula.github.io/blog/tag/goldeneye/">
+    <meta name="robots" content="max-image-preview:large">
     <meta name="referrer" content="no-referrer-when-downgrade">
     
     <meta property="og:site_name" content="Blog of Shehan">
@@ -82,16 +89,16 @@
     <meta property="og:title" content="GoldenEye - Blog of Shehan">
     <meta property="og:description" content="Shehan Sanjula&#x27;s Personal Blog :)">
     <meta property="og:url" content="https://shehansanjula.github.io/blog/tag/goldeneye/">
-    <meta property="og:image" content="https://shehansanjula.github.io/blog/content/images/2021/07/blogofshehan-bg.png">
+    <meta property="og:image" content="https://shehansanjula.github.io/blog/content/images/size/w1200/2026/12/blog-hero-cover-v2.jpg">
     <meta property="article:publisher" content="https://www.facebook.com/shehansanjula66">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="GoldenEye - Blog of Shehan">
     <meta name="twitter:description" content="Shehan Sanjula&#x27;s Personal Blog :)">
     <meta name="twitter:url" content="https://shehansanjula.github.io/blog/tag/goldeneye/">
-    <meta name="twitter:image" content="https://shehansanjula.github.io/blog/content/images/2021/07/blogofshehan-bg.png">
-    <meta name="twitter:site" content="@ShehanSanjula1">
-    <meta property="og:image:width" content="1051">
-    <meta property="og:image:height" content="601">
+    <meta name="twitter:image" content="https://shehansanjula.github.io/blog/content/images/size/w1200/2026/12/blog-hero-cover-v2.jpg">
+    <meta name="twitter:site" content="@shehansanjula66">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
     
     <script type="application/ld+json">
 {
@@ -112,12 +119,14 @@
 }
     </script>
 
-    <meta name="generator" content="Ghost 5.85">
+    <meta name="generator" content="Ghost 6.85">
     <link rel="alternate" type="application/rss+xml" title="Blog of Shehan" href="https://shehansanjula.github.io/blog/rss/">
     
-    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.1/umd/sodo-search.min.js" data-key="7fb26fe09682dc4d27f03ee2ef" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.1/umd/main.css" data-sodo-search="https://shehansanjula.github.io/blog/" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js" data-key="7fb26fe09682dc4d27f03ee2ef" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css" data-sodo-search="https://shehansanjula.github.io/blog/" data-locale="en" crossorigin="anonymous"></script>
     
     <link href="https://shehansanjula.github.io/blog/webmentions/receive/" rel="webmention">
+    <script defer src="/blog/public/cards.min.js?v=Ggospc_s4UzAKVJ2"></script><style>:root {--ghost-accent-color:#1ebba3;}</style>
+    <link rel="stylesheet" type="text/css" href="/blog/public/cards.min.css?v=HwZzXGJ5GhXMAun4">
     <!-- link tag -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" integrity="sha512-vswe+cgvic/XBoF1OcM/TeJ2FW0OofqAVdCZiEYkd6dwGXthvkSFWOoGGJgS2CW70VK5dQM5Oh+7ne47s74VTg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <!-- line_numbers -->
@@ -306,13 +315,22 @@ hsla(0, 0%, 100%, .5);
 <style>
 .m-footer-copyright span:nth-child(2), .m-footer-copyright span:nth-child(3) {
     display: none;
-}<style>:root {--ghost-accent-color: #1ebba3;}</style>
+}
+</style>
 
     <style>
       :root {
         --primary-subtle-color: var(--ghost-accent-color) !important;
       }
+      body {
+        font-family: var(--gh-font-body, 'Poppins', 'Source Sans Pro', Helvetica, Arial, sans-serif);
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: var(--gh-font-heading, var(--gh-font-body, 'Poppins', 'Source Sans Pro', Helvetica, Arial, sans-serif));
+      }
     </style>
+
+    <link rel="stylesheet" type="text/css" href="/blog/assets/css/portfolio-theme.css?v=PWNgoA3PH61F0XmK" media="screen" />
 
     <script>
       // @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&dn=expat.txt Expat
@@ -346,9 +364,10 @@ hsla(0, 0%, 100%, .5);
     <button class="m-icon-button in-mobile-topbar js-open-menu" aria-label="Open menu">
       <span class="icon-menu" aria-hidden="true"></span>
     </button>
-      <a href="https://shehansanjula.github.io/blog" class="m-logo in-mobile-topbar">
-        <img src="https://shehansanjula.github.io/blog/content/images/2021/07/shehan_logo_600_72px-1.png" alt="Blog of Shehan" class="">
-      </a>
+    <a href="https://shehansanjula.github.io/blog" class="p-site-logo in-mobile-topbar" aria-label="Blog of Shehan">
+      <span class="p-site-logo__initial">S</span>hehan&nbsp;<span class="p-site-logo__initial">S</span>anjula
+      <span class="p-site-logo__badge">Blog</span>
+    </a>
     <button class="m-icon-button in-mobile-topbar js-open-search"  aria-label="Open search">
       <span class="icon-search" aria-hidden="true"></span>
     </button>
@@ -363,32 +382,33 @@ hsla(0, 0%, 100%, .5);
         <div class="m-nav js-main-nav">
           <nav class="m-nav__left js-main-nav-left" role="navigation" aria-label="Main menu">
             <ul>
-                <li class="only-desktop">
-                  <a href="https://shehansanjula.github.io/blog" class="m-logo">
-                    <img src="https://shehansanjula.github.io/blog/content/images/2021/07/shehan_logo_600_72px-1.png" alt="Blog of Shehan" class="">
-                  </a>
-                </li>
+              <li class="only-desktop p-brand-item">
+                <a href="https://shehansanjula.github.io/blog" class="p-site-logo" aria-label="Blog of Shehan">
+                  <span class="p-site-logo__initial">S</span>hehan&nbsp;<span class="p-site-logo__initial">S</span>anjula
+                  <span class="p-site-logo__badge">Blog</span>
+                </a>
+              </li>
                 
-    <li class="nav-me">
-      <a href="https://shehansanjula.github.io/">Me</a>
+    <li class="p-nav-item nav-me">
+      <a href="https://shehansanjula.github.io/">Me<span class="p-dot-effect" aria-hidden="true"></span></a>
     </li>
-    <li class="nav-blog">
-      <a href="https://shehansanjula.github.io/blog/">Blog</a>
+    <li class="p-nav-item nav-blog">
+      <a href="https://shehansanjula.github.io/blog/">Blog<span class="p-dot-effect" aria-hidden="true"></span></a>
     </li>
-    <li class="nav-starting-point">
-      <a href="https://shehansanjula.github.io/blog/tag/startingpoint-walkthrough-htb/">Starting Point</a>
+    <li class="p-nav-item nav-starting-point">
+      <a href="https://shehansanjula.github.io/blog/tag/startingpoint-walkthrough-htb/">Starting Point<span class="p-dot-effect" aria-hidden="true"></span></a>
     </li>
-    <li class="nav-cybersecurity">
-      <a href="https://shehansanjula.github.io/blog/tag/cybersecurity/">Cybersecurity</a>
+    <li class="p-nav-item nav-cybersecurity">
+      <a href="https://shehansanjula.github.io/blog/tag/cybersecurity/">Cybersecurity<span class="p-dot-effect" aria-hidden="true"></span></a>
     </li>
-    <li class="nav-open-source">
-      <a href="https://shehansanjula.github.io/blog/tag/open-source-articles/">Open Source</a>
+    <li class="p-nav-item nav-open-source">
+      <a href="https://shehansanjula.github.io/blog/tag/open-source-articles/">Open Source<span class="p-dot-effect" aria-hidden="true"></span></a>
     </li>
-    <li class="nav-publications">
-      <a href="https://shehansanjula.github.io/blog/tag/publications/">Publications</a>
+    <li class="p-nav-item nav-publications">
+      <a href="https://shehansanjula.github.io/blog/tag/publications/">Publications<span class="p-dot-effect" aria-hidden="true"></span></a>
     </li>
-    <li class="nav-entertainment">
-      <a href="https://shehansanjula.github.io/blog/tag/entertainment/">Entertainment</a>
+    <li class="p-nav-item nav-entertainment">
+      <a href="https://shehansanjula.github.io/blog/tag/entertainment/">Entertainment<span class="p-dot-effect" aria-hidden="true"></span></a>
     </li>
 
                 <li class="more">
@@ -417,7 +437,7 @@ hsla(0, 0%, 100%, .5);
                                     <h3 class="m-recent-article__title js-recent-article-title" title="Challenges of Cloud Forensics">
                                       Challenges of Cloud Forensics
                                     </h3>
-                                    <span class="m-recent-article__date">3 years ago</span>
+                                    <span class="m-recent-article__date">4 years ago</span>
                                   </a>
                                 </div>
                                 <div class="swiper-slide">
@@ -428,7 +448,7 @@ hsla(0, 0%, 100%, .5);
                                     <h3 class="m-recent-article__title js-recent-article-title" title="Spam Detection in Email using Machine Learning">
                                       Spam Detection in Email using Machine Learning
                                     </h3>
-                                    <span class="m-recent-article__date">3 years ago</span>
+                                    <span class="m-recent-article__date">4 years ago</span>
                                   </a>
                                 </div>
                                 <div class="swiper-slide">
@@ -439,7 +459,7 @@ hsla(0, 0%, 100%, .5);
                                     <h3 class="m-recent-article__title js-recent-article-title" title="Tips to maintain your mental health on social media without being a victim of cyberspace">
                                       Tips to maintain your mental health on social media without being a victim of cyberspace
                                     </h3>
-                                    <span class="m-recent-article__date">4 years ago</span>
+                                    <span class="m-recent-article__date">5 years ago</span>
                                   </a>
                                 </div>
                                 <div class="swiper-slide">
@@ -450,7 +470,7 @@ hsla(0, 0%, 100%, .5);
                                     <h3 class="m-recent-article__title js-recent-article-title" title="Introduction to privacy policy implementation in organisations">
                                       Introduction to privacy policy implementation in organisations
                                     </h3>
-                                    <span class="m-recent-article__date">4 years ago</span>
+                                    <span class="m-recent-article__date">5 years ago</span>
                                   </a>
                                 </div>
                             </div>
@@ -526,7 +546,7 @@ hsla(0, 0%, 100%, .5);
         <a href="https://shehansanjula.github.io/blog/tag/iso-iec-27017/">ISO/IEC 27017</a>
       </li>
       <li class="nav-income-tax-calculator">
-        <a href="https://shehansanjula.github.io/blog/income-tax-calculator/">Income Tax Calculator</a>
+        <a href="https://shehansanjula.github.io/Sri-Lanka-Income-Tax-Calculator/">Income Tax Calculator</a>
       </li>
   </ul>
 
@@ -535,7 +555,7 @@ hsla(0, 0%, 100%, .5);
 
 <main class="main-wrap">
     
-  <section class="m-hero no-picture " data-animate="fade">
+  <section class="m-hero no-picture p-hero-vcut" data-animate="fade">
     <div class="m-hero__content" data-animate="fade-down">
       <h1 class="m-hero-title bigger">GoldenEye</h1>
       <div class="m-hero__meta">
@@ -569,7 +589,7 @@ hsla(0, 0%, 100%, .5);
           </h2>
         </div>
         <div class="m-article-card__timestamp">
-          <span>5 years ago</span>
+          <span>6 years ago</span>
           <span>&bull;</span>
           <span>2 min read</span>
         </div>
@@ -612,9 +632,14 @@ hsla(0, 0%, 100%, .5);
 </div>
 
     
-<footer class="m-footer">
-  <div class="m-footer__content">
-      <nav class="m-footer__nav-secondary" role="navigation" aria-label="Secondary menu in footer">
+<footer class="p-footer">
+  <div class="p-footer__main">
+    <a class="p-footer__logo" href="https://shehansanjula.github.io/">
+      <span>S</span>hehan <span>S</span>anjula
+    </a>
+    <p class="p-footer__tagline">Security is just an illusion 🎩</p>
+
+      <nav class="p-footer__nav" role="navigation" aria-label="Secondary menu in footer">
         
   <ul class="m-secondary-menu">
       <li class="nav-tryhackme-write-ups">
@@ -627,35 +652,73 @@ hsla(0, 0%, 100%, .5);
         <a href="https://shehansanjula.github.io/blog/tag/iso-iec-27017/">ISO/IEC 27017</a>
       </li>
       <li class="nav-income-tax-calculator">
-        <a href="https://shehansanjula.github.io/blog/income-tax-calculator/">Income Tax Calculator</a>
+        <a href="https://shehansanjula.github.io/Sri-Lanka-Income-Tax-Calculator/">Income Tax Calculator</a>
       </li>
   </ul>
 
       </nav>
-    <nav class="m-footer-social">
-        <a href="https://www.facebook.com/shehansanjula66" target="_blank" rel="noopener" aria-label="Facebook">
-          <span class="icon-facebook" aria-hidden="true"></span>
+
+    <ul class="p-footer__social" aria-label="Social links">
+      <li>
+        <a href="https://github.com/ShehanSanjula" target="_blank" rel="noopener" aria-label="GitHub" title="Shehan's GitHub profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.11.79-.25.79-.55v-2.15c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.04 11.04 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
         </a>
-        <a href="https://twitter.com/ShehanSanjula1" target="_blank" rel="noopener" aria-label="Twitter">
-          <span class="icon-twitter" aria-hidden="true"></span>
+      </li>
+      <li>
+        <a href="https://www.facebook.com/shehansanjula66" target="_blank" rel="noopener" aria-label="Facebook" title="Shehan's Facebook profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
         </a>
-      <a href="https://shehansanjula.github.io/blog/rss" aria-label="RSS">
-        <span class="icon-rss" aria-hidden="true"></span>
-      </a>
-    </nav>
-       <p class="m-footer-copyright">
-      <span>Blog of Shehan &copy; 2018 - 2026</span>
-      <span>&nbsp; &bull; &nbsp;</span>  
-    </p>
-    <p class="m-footer-copyright jslicense">
-      <span>Published with ❤ </span>
+      </li>
+      <li>
+        <a href="https://x.com/shehansanjula66" target="_blank" rel="noopener" aria-label="Twitter" title="Shehan's Twitter profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="https://lk.linkedin.com/in/shehansanjula" target="_blank" rel="noopener" aria-label="LinkedIn" title="Shehan's LinkedIn profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.instagram.com/shehansanjula66" target="_blank" rel="noopener" aria-label="Instagram" title="Shehan's Instagram profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="https://shehansanjula.github.io/" target="_blank" rel="noopener" aria-label="Portfolio" title="Shehan's Portfolio Website">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm7.93 9h-3.09a15.6 15.6 0 0 0-1.38-5.01A8.03 8.03 0 0 1 19.93 11zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.987 7.987 0 0 1 5.08 16zm2.95-8H5.08a7.987 7.987 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.32-.16-2s.07-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="https://shehansanjula.github.io/Sri-Lanka-Income-Tax-Calculator/" target="_blank" rel="noopener" aria-label="Tax Calculator" title="Sri Lanka Income Tax Calculator">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2m0 2v4h10V4H7m0 6v2h2v-2H7m4 0v2h2v-2h-2m4 0v2h2v-2h-2m-8 4v2h2v-2H7m4 0v2h2v-2h-2m4 0v6h2v-6h-2m-8 4v2h2v-2H7m4 0v2h2v-2h-2z"/></svg>
+        </a>
+      </li>
+      <li>
+        <a href="https://shehansanjula.github.io/blog/rss" aria-label="RSS" title="RSS Feed">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19 7.38 20 6.18 20 5 20 4 19 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27V4.44m0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93V10.1z"/></svg>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <div class="p-footer__bottom">
+    <p class="p-footer__copyright">
+      &copy; 2018-2027 <a href="https://shehansanjula.github.io/">Shehan Sanjula</a> &bull; Blog of Shehan &bull; All rights reserved.
     </p>
   </div>
 </footer>
 
-    <script defer src="/blog/assets/js/manifest.js?v=cdbe8c64a5"></script>
-    <script defer src="/blog/assets/js/vendor.js?v=cdbe8c64a5"></script>
-    <script defer src="/blog/assets/js/app.js?v=cdbe8c64a5"></script>
+    <button type="button" id="p-scroll-top" class="p-scroll-top" aria-label="Scroll to top">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+
+    <script defer src="/blog/assets/js/manifest.js?v=AxY3aMqVGv4fO9OY"></script>
+    <script defer src="/blog/assets/js/vendor.js?v=G5tqcFLTpjcUX-cZ"></script>
+    <script defer src="/blog/assets/js/app.js?v=GnUCqDj_N1r-aXna"></script>
+    <script defer src="/blog/assets/js/portfolio-particles.js?v=zNNNia3h957a9q8k"></script>
 
     
 
@@ -667,6 +730,7 @@ hsla(0, 0%, 100%, .5);
 <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-powershell.min.js" integrity="sha512-mNRS5mGSidY0juPNlXC17z6atUusuE8Fdbu5+zK6drBDbroYeaEfudGKSRoFvRpzseJq2v3bNOwpEFHi6L82Aw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-ruby.min.js" integrity="sha512-/Dti0iV9cxgJe8r0U/89YJIv9ZBQu1ExEWffVyBj4juMQ4GNglQ3TQ0Up4gcbiHvg0g87arcUFbKBtw2PxH1Dw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-csharp.min.js" integrity="sha512-pmt3kb6dRndjFXFFwCa3rSzuUQ0GjeCfC5QULWde+8ZBIsUzuP1heOIOSAMfAyXHSufrrTp8h7UHw85K4IJ2/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-c.min.js" integrity="sha512-8VrjxGFLIkS0mgEmO3p46A5OkqATHhrNVwyv2V7yUeZrk1jmSDuI3SOEpC9XHEHUWEOsfzzcJeBlUkee9lKGrw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js" integrity="sha512-namzGTZvHaug0jeipHRN2pMepMiJj+EbrloktVFlMYGnA0EwZhbdLeENjBYLCgoghVbZGinIz/FFYHmB0o3wLw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <!-- line_numbers -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/line-numbers/prism-line-numbers.min.js" integrity="sha512-BttltKXFyWnGZQcRWj6osIg7lbizJchuAMotOkdLxHxwt/Hyo+cl47bZU0QADg+Qt5DJwni3SbYGXeGMB5cBcw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>

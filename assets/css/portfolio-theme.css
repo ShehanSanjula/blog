@@ -1,0 +1,1052 @@
+/* ==========================================================================
+   Portfolio-Unified Blog Theme (Shehan Sanjula)
+   Brings shehansanjula.github.io colors, typography, and signature components
+   into Ghost 6 (myliebling9) with full Light & Dark mode support.
+   ========================================================================== */
+
+:root {
+  --p-accent: #1ebba3;
+  --p-accent-dark: #159a85;
+  --p-accent-soft: #87d5c6;
+  --p-accent-glow: rgba(30, 187, 163, 0.22);
+  --p-font-primary: 'Poppins', 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --p-footer-upper: #1e1e1e;
+  --p-footer-lower: #191919;
+  --p-footer-btn: #242424;
+  --primary-subtle-color: #1ebba3 !important;
+}
+
+/* Light Mode — aligned with shehansanjula.github.io */
+[data-theme="light"] {
+  --background-color: #ffffff;
+  --p-surface-color: #ffffff;
+  --p-surface-muted: #f7f9f9;
+  --primary-foreground-color: #676767;
+  --secondary-foreground-color: #303030;
+  --primary-subtle-color: #1ebba3;
+  --secondary-subtle-color: #f2fbf9;
+  --titles-color: #303030;
+  --link-color: #149682;
+  --primary-border-color: #e4e9e8;
+  --secondary-border-color: #e9f5f3;
+  --article-shadow-normal: 0 2px 10px rgba(0, 0, 0, 0.08);
+  --article-shadow-hover: 0 15px 28px rgba(0, 0, 0, 0.16);
+  --transparent-background-color: rgba(255, 255, 255, 0.97);
+  --footer-background-color: #1e1e1e;
+  --button-shadow-color-normal: rgba(0, 0, 0, 0.12);
+  --button-shadow-color-hover: rgba(30, 187, 163, 0.35);
+  --table-background-color-odd: #f7f9f9;
+  --table-head-border-bottom: #e2e8e7;
+  --toggle-darkmode-background-color: rgba(0, 0, 0, 0.06);
+  --header-menu-gradient-first-color: rgba(255, 255, 255, 0);
+  --header-menu-gradient-second-color: #ffffff;
+}
+
+/* Dark Mode — aligned with portfolio charcoal (#141414 / #1E1E1E / #242424) + #1EBBA3 */
+[data-theme="dark"] {
+  --background-color: #141414;
+  --p-surface-color: #1e1e1e;
+  --p-surface-muted: #191919;
+  --primary-foreground-color: #d2d6d5;
+  --secondary-foreground-color: #ffffff;
+  --primary-subtle-color: #1ebba3;
+  --secondary-subtle-color: #182220;
+  --titles-color: #f1f3f3;
+  --link-color: #1ebba3;
+  --primary-border-color: #2b2f2e;
+  --secondary-border-color: #232726;
+  --article-shadow-normal: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --article-shadow-hover: 0 16px 32px rgba(0, 0, 0, 0.55);
+  --transparent-background-color: rgba(20, 20, 20, 0.97);
+  --footer-background-color: #1e1e1e;
+  --button-shadow-color-normal: rgba(0, 0, 0, 0.45);
+  --button-shadow-color-hover: rgba(30, 187, 163, 0.35);
+  --table-background-color-odd: #1a1a1a;
+  --table-head-border-bottom: #2c2f2e;
+  --toggle-darkmode-background-color: rgba(255, 255, 255, 0.08);
+  --header-menu-gradient-first-color: rgba(30, 30, 30, 0);
+  --header-menu-gradient-second-color: #1e1e1e;
+}
+
+/* Base Typography & Selection */
+body {
+  font-family: var(--gh-font-body, var(--p-font-primary));
+  background-color: var(--background-color);
+  color: var(--primary-foreground-color);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--gh-font-heading, var(--gh-font-body, var(--p-font-primary)));
+}
+
+::selection {
+  background: var(--p-accent);
+  color: #ffffff;
+}
+
+::-moz-selection {
+  background: var(--p-accent);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   Header, Sticky Bar, Wordmark & 3-Dot Navigation Indicator
+   ========================================================================== */
+.m-header {
+  background-color: var(--p-surface-color);
+  padding: 12px 0;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+  z-index: 40;
+}
+
+.m-header.headroom--not-top,
+.m-header.headroom--pinned:not(.headroom--top) {
+  background-color: var(--p-surface-color);
+  box-shadow: 0 5px 15px -5px rgba(0, 0, 0, 0.22);
+}
+
+/* Transparent navbar over hero image at top of page (matching shehansanjula.github.io) */
+.m-header .l-wrapper {
+  max-width: 1340px;
+}
+
+.m-header.with-picture:not(.p-header-scrolled):not(.submenu-is-active):not(.mobile-menu-opened) {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.m-header.with-picture:not(.p-header-scrolled):not(.submenu-is-active):not(.mobile-menu-opened) .p-site-logo,
+.m-header.with-picture:not(.p-header-scrolled):not(.submenu-is-active):not(.mobile-menu-opened) .m-nav__left li,
+.m-header.with-picture:not(.p-header-scrolled):not(.submenu-is-active):not(.mobile-menu-opened) .m-nav__left li a,
+.m-header.with-picture:not(.p-header-scrolled):not(.submenu-is-active):not(.mobile-menu-opened) .m-icon-button,
+.m-header.with-picture:not(.p-header-scrolled):not(.submenu-is-active):not(.mobile-menu-opened) .m-mobile-topbar .m-icon-button {
+  color: #ffffff !important;
+}
+
+.m-header.with-picture:not(.p-header-scrolled):not(.submenu-is-active):not(.mobile-menu-opened) .m-toggle-darkmode div {
+  background-color: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.m-header.with-picture:not(.p-header-scrolled):not(.submenu-is-active):not(.mobile-menu-opened) .m-toggle-darkmode span {
+  color: #ffffff !important;
+}
+
+.m-toggle-darkmode div {
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.m-toggle-darkmode:hover div {
+  background-color: rgba(30, 187, 163, 0.22);
+  border: 1px solid rgba(30, 187, 163, 0.55);
+}
+
+.m-toggle-darkmode:hover span {
+  color: var(--p-accent) !important;
+}
+
+.m-header.with-picture:not(.p-header-scrolled):not(.submenu-is-active):not(.mobile-menu-opened) .m-nav__right:before {
+  display: none;
+}
+
+.m-header.p-header-scrolled {
+  background-color: var(--p-surface-color) !important;
+  box-shadow: 0 5px 15px -5px rgba(0, 0, 0, 0.22) !important;
+}
+
+.m-header.mobile-menu-opened {
+  background-color: var(--p-surface-color) !important;
+}
+
+/* Signature Brand Wordmark: "Shehan Sanjula" with #1EBBA3 bold "S" initials */
+.p-site-logo {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0;
+  font-family: var(--p-font-primary);
+  font-size: 21px;
+  font-weight: 500;
+  letter-spacing: -0.2px;
+  line-height: 1;
+  color: var(--titles-color);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+.p-site-logo__initial {
+  color: var(--p-accent);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 0.9;
+}
+
+.p-site-logo__badge {
+  margin-left: 8px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  background-color: rgba(30, 187, 163, 0.16);
+  color: var(--p-accent);
+  border: 1px solid rgba(30, 187, 163, 0.35);
+  align-self: center;
+  line-height: 1.4;
+}
+
+.p-site-logo.in-mobile-topbar {
+  font-size: 20px;
+}
+
+.p-site-logo.in-mobile-topbar .p-site-logo__initial {
+  font-size: 26px;
+}
+
+.p-site-logo.in-mobile-topbar .p-site-logo__badge {
+  font-size: 9px;
+  padding: 1px 6px;
+  margin-left: 6px;
+}
+
+@media only screen and (min-width: 48rem) {
+  .m-nav {
+    height: 48px;
+  }
+
+  .m-nav__left {
+    padding-top: 34px;
+    padding-bottom: 34px;
+  }
+
+  .m-nav__left li {
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.1px;
+    margin-right: 17px;
+  }
+
+  .m-nav__left li.p-brand-item {
+    margin-right: 24px;
+  }
+
+  .m-nav__left li:last-child {
+    margin-right: 0;
+  }
+
+  .m-nav__left li > a {
+    position: relative;
+    display: inline-block;
+    padding: 8px 2px 12px;
+    transition: color 0.2s ease;
+  }
+
+  .m-nav__left li > a:hover {
+    color: var(--p-accent) !important;
+  }
+
+  .m-nav__left li.nav-current > a {
+    font-weight: 600;
+  }
+
+  /* Portfolio signature 3-dot active/hover underline (.dots_effect / .dot_effect) */
+  .m-nav__left li.p-nav-item > a .p-dot-effect {
+    position: absolute;
+    left: 50%;
+    bottom: 2px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background-color: var(--p-accent);
+    transform: translateX(-50%) scale(0);
+    opacity: 0;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
+    pointer-events: none;
+  }
+
+  .m-nav__left li.p-nav-item > a .p-dot-effect:before,
+  .m-nav__left li.p-nav-item > a .p-dot-effect:after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background-color: var(--p-accent);
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .m-nav__left li.p-nav-item > a .p-dot-effect:before {
+    left: 0;
+    transform: translateX(0);
+  }
+
+  .m-nav__left li.p-nav-item > a .p-dot-effect:after {
+    left: 0;
+    transform: translateX(0);
+  }
+
+  .m-nav__left li.p-nav-item.nav-current > a .p-dot-effect,
+  .m-nav__left li.p-nav-item > a:hover .p-dot-effect,
+  .m-nav__left li.p-nav-item > a:focus-visible .p-dot-effect {
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+  }
+
+  .m-nav__left li.p-nav-item.nav-current > a .p-dot-effect:before,
+  .m-nav__left li.p-nav-item > a:hover .p-dot-effect:before,
+  .m-nav__left li.p-nav-item > a:focus-visible .p-dot-effect:before {
+    transform: translateX(-10px);
+  }
+
+  .m-nav__left li.p-nav-item.nav-current > a .p-dot-effect:after,
+  .m-nav__left li.p-nav-item > a:hover .p-dot-effect:after,
+  .m-nav__left li.p-nav-item > a:focus-visible .p-dot-effect:after {
+    transform: translateX(10px);
+  }
+}
+
+.m-icon-button:hover {
+  color: var(--p-accent) !important;
+}
+
+.m-submenu {
+  background-color: var(--p-surface-color);
+  border-top: 1px solid var(--primary-border-color);
+}
+
+/* ==========================================================================
+   Hero Section — Responsive V-Cut, Dark Overlay, Particles, Role Bar & Socials
+   ========================================================================== */
+.m-hero.with-picture {
+  background-color: #111111;
+}
+
+.m-hero.with-picture:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.38) 0%,
+    rgba(0, 0, 0, 0.28) 55%,
+    rgba(8, 18, 17, 0.52) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.m-hero__picture {
+  opacity: 0.96;
+  z-index: 0;
+}
+
+.m-hero__content {
+  position: relative;
+  z-index: 3;
+}
+
+/* Signature V-Shaped Bottom Edge on listing/home/tag/author/page heroes */
+.m-hero.p-hero-vcut {
+  --hero-v-depth: clamp(32px, 5.2vw, 82px);
+  padding-bottom: calc(var(--hero-v-depth) + 56px) !important;
+  -webkit-clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - var(--hero-v-depth)),
+    50% 100%,
+    0 calc(100% - var(--hero-v-depth))
+  );
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - var(--hero-v-depth)),
+    50% 100%,
+    0 calc(100% - var(--hero-v-depth))
+  );
+}
+
+@media only screen and (min-width: 80rem) {
+  .m-hero.with-picture.p-hero-vcut {
+    min-height: 540px;
+  }
+}
+
+/* Interactive Particle Canvas inside Hero */
+.p-hero-particles {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: auto;
+}
+
+/* Responsive domain watermark anchored cleanly above the V-cut on all screen widths */
+.p-hero-watermark {
+  position: absolute;
+  right: clamp(20px, 3vw, 48px);
+  bottom: calc(var(--hero-v-depth, 56px) + 16px);
+  z-index: 2;
+  font-family: var(--p-font-primary);
+  font-size: clamp(0.85rem, 1.15vw, 1.15rem);
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: rgba(135, 213, 198, 0.45);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+}
+
+@media only screen and (max-width: 640px) {
+  .p-hero-watermark {
+    right: 50%;
+    transform: translateX(50%);
+    bottom: calc(var(--hero-v-depth, 32px) + 12px);
+    font-size: 0.78rem;
+    opacity: 0.75;
+  }
+}
+
+/* Hero Eyebrow Badge (matching portfolio .section_title h3 > span) */
+.p-hero-eyebrow {
+  margin-bottom: 14px;
+}
+
+.p-hero-eyebrow span {
+  position: relative;
+  display: inline-block;
+  padding: 4px 36px;
+  color: var(--p-accent);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0)
+  );
+}
+
+.p-hero-eyebrow span:before,
+.p-hero-eyebrow span:after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  border-radius: 50%;
+  background-color: var(--p-accent);
+  opacity: 0.6;
+}
+
+.p-hero-eyebrow span:before {
+  left: 14px;
+}
+
+.p-hero-eyebrow span:after {
+  right: 14px;
+}
+
+.m-hero-title.bigger {
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+/* Hero Role Pill Bar (matching portfolio .expart_list) */
+.p-hero-roles {
+  display: inline-block;
+  margin: 12px auto 0 !important;
+  padding: 7px 34px;
+  font-size: 0.95rem !important;
+  font-weight: 400;
+  letter-spacing: 0.4px;
+  color: rgba(255, 255, 255, 0.85) !important;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0.09),
+    rgba(255, 255, 255, 0)
+  );
+  max-width: 100%;
+}
+
+/* Hero Social Icons Row (matching portfolio .header_social_share) */
+.p-hero-social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 26px 0 0;
+  padding: 0;
+}
+
+.p-hero-social li a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  color: #c8d0cf;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.p-hero-social li a svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+.p-hero-social li a:hover {
+  color: var(--p-accent);
+  background-color: rgba(30, 187, 163, 0.14);
+  border-color: rgba(30, 187, 163, 0.45);
+  transform: translateY(-2px);
+}
+
+/* Author Hero Avatar Ring (#87D5C6 matching portfolio About avatar) */
+.m-hero-avatar {
+  border: 5px solid var(--p-accent-soft) !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* ==========================================================================
+   Content Layout, Section Headings, Featured Slider & Article Cards
+   ========================================================================== */
+.l-content {
+  padding-top: 48px;
+}
+
+.m-featured-slider.swiper {
+  margin-top: 0 !important;
+  border-radius: 8px;
+  box-shadow: var(--article-shadow-normal);
+}
+
+.m-featured-article {
+  background-color: #1e1e1e;
+}
+
+.m-featured-article__picture:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.22) 0%,
+    rgba(0, 0, 0, 0.48) 45%,
+    rgba(10, 18, 17, 0.9) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.m-featured-article__content,
+.m-featured-article__meta,
+.m-featured-article__ribbon {
+  z-index: 2;
+}
+
+.m-featured-article__title {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+}
+
+.m-featured-article__ribbon {
+  background-color: var(--p-accent) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.m-featured-article__tag {
+  background-color: rgba(30, 187, 163, 0.9);
+  color: #ffffff !important;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.m-featured-article__author {
+  border: 2px solid var(--p-accent-soft) !important;
+  border-radius: 50% !important;
+  overflow: hidden;
+}
+
+/* Section Title Accent (matching portfolio .section_title hairline + teal bar) */
+.p-section-header {
+  text-align: center;
+  margin: 0 auto 38px;
+  width: 100%;
+}
+
+.p-section-header__eyebrow {
+  display: inline-block;
+  position: relative;
+  padding: 3px 28px;
+  color: var(--p-accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.p-section-header__eyebrow:before,
+.p-section-header__eyebrow:after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  margin-top: -2.5px;
+  border-radius: 50%;
+  background-color: var(--p-accent);
+  opacity: 0.4;
+}
+
+.p-section-header__eyebrow:before { left: 10px; }
+.p-section-header__eyebrow:after { right: 10px; }
+
+.p-section-header__title,
+.m-section-title.in-recommended {
+  position: relative;
+  color: var(--titles-color);
+  font-size: 1.95rem;
+  font-weight: 300;
+  padding-bottom: 16px;
+  margin: 0;
+  text-align: center;
+}
+
+.p-section-header__title span {
+  font-weight: 700;
+}
+
+.p-section-header__title:before,
+.m-section-title.in-recommended:before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 150px;
+  height: 1px;
+  margin-left: -75px;
+  background: linear-gradient(to right, transparent, var(--primary-border-color), transparent);
+}
+
+.p-section-header__title:after,
+.m-section-title.in-recommended:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 42px;
+  height: 2px;
+  margin-left: -21px;
+  background-color: var(--p-accent);
+}
+
+/* Article Cards — aligned with portfolio .entry_post */
+.m-article-card {
+  background-color: var(--p-surface-color);
+  border: 1px solid var(--primary-border-color);
+  border-radius: 8px;
+  box-shadow: var(--article-shadow-normal);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.m-article-card:before {
+  box-shadow: none !important;
+}
+
+.m-article-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--article-shadow-hover);
+  border-color: rgba(30, 187, 163, 0.4);
+}
+
+.m-article-card__picture {
+  border-radius: 7px 7px 0 0;
+  overflow: hidden;
+  background-color: #1e1e1e;
+}
+
+.m-article-card__picture-background {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+}
+
+.m-article-card:hover .m-article-card__picture-background {
+  transform: scale(1.06);
+}
+
+.m-article-card__author {
+  border: 2px solid var(--p-accent-soft) !important;
+  border-radius: 50% !important;
+  overflow: hidden;
+}
+
+.m-article-card__featured {
+  background-color: var(--p-accent) !important;
+  color: #ffffff !important;
+}
+
+.m-article-card__tag {
+  color: var(--link-color) !important;
+  font-weight: 600;
+  font-size: 0.8125rem;
+  letter-spacing: 0.3px;
+  transition: color 0.2s ease;
+}
+
+.m-article-card__tag:hover {
+  color: var(--p-accent) !important;
+}
+
+.m-article-card__title {
+  color: var(--titles-color);
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.m-article-card:hover .m-article-card__title {
+  color: var(--p-accent);
+}
+
+.m-article-card__timestamp {
+  color: var(--primary-foreground-color);
+  opacity: 0.85;
+}
+
+/* Pagination */
+.m-pagination .m-icon-button.filled {
+  background-color: var(--p-surface-color);
+  border: 1px solid var(--primary-border-color);
+  color: var(--titles-color);
+  transition: all 0.25s ease;
+}
+
+.m-pagination .m-icon-button.filled:hover {
+  background-color: var(--p-accent);
+  border-color: var(--p-accent);
+  color: #ffffff !important;
+}
+
+/* ==========================================================================
+   Post Page, Tags, Author Box & Prose Accents
+   ========================================================================== */
+/* Refined Poppins body copy (keeps headings & Prism code blocks untouched) */
+.l-post-content p,
+.l-post-content ul,
+.l-post-content ol {
+  font-size: 0.96875rem;
+  line-height: 1.75;
+  letter-spacing: 0.15px;
+}
+
+.l-post-content p {
+  margin-bottom: 22px;
+}
+
+.l-post-content li {
+  margin-bottom: 10px;
+}
+
+.l-post-content a {
+  color: var(--link-color);
+  border-bottom-color: rgba(30, 187, 163, 0.45);
+}
+
+.l-post-content a:hover {
+  color: var(--p-accent);
+  border-bottom-color: var(--p-accent);
+}
+
+.l-post-content blockquote {
+  border-left: 3px solid var(--p-accent) !important;
+  background-color: var(--secondary-subtle-color);
+  padding: 16px 22px;
+  border-radius: 0 6px 6px 0;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.l-post-content blockquote p {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.m-heading__meta__tag {
+  color: var(--p-accent) !important;
+  font-weight: 600;
+}
+
+.m-share__content .m-icon-button.filled:hover {
+  background-color: var(--p-accent);
+  border-color: var(--p-accent);
+  color: #ffffff !important;
+}
+
+.progress-ring__circle {
+  stroke: var(--p-accent) !important;
+}
+
+.m-tags ul li a {
+  background-color: var(--secondary-subtle-color);
+  border: 1px solid rgba(30, 187, 163, 0.28);
+  color: var(--link-color);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.m-tags ul li a:hover {
+  background-color: var(--p-accent);
+  border-color: var(--p-accent);
+  color: #ffffff !important;
+}
+
+.m-author {
+  background-color: var(--p-surface-muted);
+  border-top: 1px solid var(--primary-border-color);
+  border-bottom: 1px solid var(--primary-border-color);
+}
+
+.m-author-picture {
+  border: 4px solid var(--p-accent-soft) !important;
+  border-radius: 50% !important;
+  overflow: hidden;
+}
+
+.m-author-links li a:hover {
+  color: var(--p-accent);
+}
+
+.m-recommended {
+  background-color: var(--p-surface-muted);
+}
+
+/* Search Modal */
+.m-search__form input {
+  background-color: var(--p-surface-color);
+  border-color: var(--primary-border-color);
+  color: var(--titles-color);
+}
+
+.m-search__form input:focus {
+  border-color: var(--p-accent);
+  box-shadow: 0 0 0 3px var(--p-accent-glow);
+}
+
+.m-result__link:hover .m-result__title {
+  color: var(--p-accent);
+}
+
+/* ==========================================================================
+   Two-Tier Charcoal Footer (exact match to shehansanjula.github.io)
+   ========================================================================== */
+.p-footer {
+  background-color: var(--p-footer-upper);
+  color: #ffffff;
+  flex-shrink: 0;
+  margin-top: auto;
+}
+
+.p-footer__main {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 72px 20px 56px;
+  text-align: center;
+}
+
+.p-footer__logo {
+  display: inline-block;
+  font-family: var(--p-font-primary);
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.1;
+  color: #ffffff;
+  text-decoration: none;
+  margin-bottom: 14px;
+  transition: opacity 0.2s ease;
+}
+
+.p-footer__logo span {
+  color: var(--p-accent);
+  font-size: 50px;
+  font-weight: 700;
+}
+
+.p-footer__logo:hover {
+  color: #ffffff;
+  opacity: 0.92;
+}
+
+.p-footer__tagline {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0 auto 24px;
+}
+
+.p-footer__nav {
+  margin-bottom: 28px;
+}
+
+.p-footer__nav .m-secondary-menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.p-footer__nav .m-secondary-menu li a {
+  color: #c9d1d0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.p-footer__nav .m-secondary-menu li a:hover {
+  color: var(--p-accent);
+}
+
+.p-footer__social {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.p-footer__social li a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: var(--p-footer-btn);
+  color: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: color 0.25s ease, transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.p-footer__social li a svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+}
+
+.p-footer__social li a:hover {
+  color: var(--p-accent);
+  border-color: rgba(30, 187, 163, 0.45);
+  box-shadow: 0 6px 20px rgba(30, 187, 163, 0.2);
+  transform: translateY(-3px);
+}
+
+.p-footer__bottom {
+  background-color: var(--p-footer-lower);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  text-align: center;
+}
+
+.p-footer__copyright {
+  margin: 0;
+  color: #999999;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.p-footer__copyright a {
+  color: #cccccc;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.p-footer__copyright a:hover {
+  color: var(--p-accent);
+}
+
+/* Floating Scroll-to-Top Button (stacked cleanly above Ghost Feedback pill) */
+.p-scroll-top {
+  position: fixed;
+  right: 24px;
+  bottom: 94px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--p-accent);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 35;
+  box-shadow: 0 6px 18px rgba(30, 187, 163, 0.35);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease, background-color 0.2s ease;
+}
+
+.p-scroll-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.p-scroll-top:hover {
+  background-color: var(--p-accent-dark);
+  transform: translateY(-3px);
+}
+
+.p-scroll-top svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media only screen and (max-width: 450px) {
+  .p-footer__logo {
+    font-size: 32px;
+  }
+
+  .p-footer__logo span {
+    font-size: 40px;
+  }
+
+  .p-footer__social li a {
+    width: 38px;
+    height: 38px;
+  }
+}
