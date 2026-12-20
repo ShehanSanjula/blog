@@ -21,7 +21,7 @@ jobs:
           body: |
             ## 🚀 **New Release: ${{ github.ref_name }}**
 
-            **2027 Stable Release — Unified Portfolio Design, Refined Reading UX & Security Hardening**
+            **2027 Stable Release — Unified Portfolio Design & Refined Reading UX**
 
             ### ✨ What's New
             - **Unified Portfolio Visual Identity**:
@@ -29,9 +29,6 @@ jobs:
               - Added the transparent-to-sticky navbar with the `Shehan Sanjula` wordmark and 3-dot active/hover indicator, responsive V-cut hero divider, custom dark cybersecurity lab hero cover with responsive domain watermark, interactive HTML5 Canvas particles, and quick social links.
               - Rebuilt the footer into the signature two-tier charcoal footer (`#1E1E1E` / `#191919`) with circular `#242424` social buttons, plus matching 404 page and floating scroll-to-top button.
               - Refined article reading typography, featured card scrim contrast, circular author badges, and public SlideShare embeds.
-            - **Security & Maintenance**:
-              - Added Content-Security-Policy (CSP) and `strict-origin-when-cross-origin` Referrer-Policy meta tags across all pages.
-              - Updated `README.md`, `RELEASE_NOTES.md`, and `LICENSE` (`2018-2027`).
 
             Enjoy the new updates! 🎉
           draft: false
