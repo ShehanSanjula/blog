@@ -848,8 +848,16 @@ hsla(0, 0%, 100%, .5);
 
   <div class="p-footer__bottom">
     <p class="p-footer__copyright">
-      &copy; 2018-2027 <a href="https://shehansanjula.github.io/">Shehan Sanjula</a> &bull; Blog of Shehan &bull; All rights reserved.
+      &copy; 2018-<span id="copyright-year">2027</span> <a href="https://shehansanjula.github.io/">Shehan Sanjula</a> &bull; Blog of Shehan &bull; All rights reserved.
     </p>
+  <script>
+      (function () {
+        var now = new Date();
+        var year = Math.max(2027, now.getFullYear() + (now.getMonth() >= 10 ? 1 : 0));
+        var el = document.getElementById('copyright-year');
+        if (el) el.textContent = year;
+      })();
+    </script>
   </div>
 </footer>
 
