@@ -8,6 +8,7 @@
 ![SVG](https://img.shields.io/badge/Language-SVG-FF9900?style=flat&logo=svg&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Language-Markdown-000000?style=flat&logo=markdown&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/Hosting-GitHub_Pages-181717?style=flat&logo=github&logoColor=white)
+![Security](https://img.shields.io/badge/Security-Hardened-1EBBA3?style=flat&logo=letsencrypt&logoColor=white)
 
 ### Stable Release
 ![version](https://img.shields.io/badge/Version-v1.0_--_2027_Stable-informational?style=flat&logoColor=white&color=2bbc8a)
