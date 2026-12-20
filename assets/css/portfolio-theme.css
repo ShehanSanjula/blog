@@ -514,10 +514,30 @@ h1, h2, h3, h4, h5, h6 {
   transform: translateY(-2px);
 }
 
-/* Author Hero Avatar Ring (#87D5C6 matching portfolio About avatar) */
+/* Author Hero Avatar Ring & Social Buttons */
 .m-hero-avatar {
   border: 5px solid var(--p-accent-soft) !important;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.m-hero-social li a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: #c8d0cf !important;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.m-hero-social li a:hover {
+  color: var(--p-accent) !important;
+  background-color: rgba(30, 187, 163, 0.16);
+  border-color: rgba(30, 187, 163, 0.48);
+  transform: translateY(-2px);
 }
 
 /* ==========================================================================
