@@ -19,9 +19,7 @@ jobs:
         with:
           name: ${{ github.ref_name }} - 2027 Stable
           body: |
-            ## 🚀 **New Release: ${{ github.ref_name }}**
-
-            **2027 Stable Release — Unified Portfolio Design, Refined Reading UX & Security Hardening**
+            ## 🚀 **2027 Stable Release — Unified Portfolio Design, Refined Reading UX & Security Hardening**
 
             ### ✨ What's New
             - **Unified Portfolio Visual Identity**:
@@ -31,8 +29,6 @@ jobs:
               - Refined article reading typography, featured card scrim contrast, circular author badges, and public SlideShare embeds.
             - **Security**:
               - Applied general web security hardening across all pages.
-
-            Enjoy the new updates! 🎉
           draft: false
           prerelease: false
         env:
