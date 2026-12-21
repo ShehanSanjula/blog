@@ -11,7 +11,7 @@
 ![Security](https://img.shields.io/badge/Security-Hardened-1EBBA3?style=flat&logo=letsencrypt&logoColor=white)
 
 ### Stable Release
-![version](https://img.shields.io/badge/Version-v1.0_--_2027_Stable-informational?style=flat&logoColor=white&color=2bbc8a)
+![version](https://img.shields.io/badge/Version-v1.0.1_--_2027_Stable-informational?style=flat&logoColor=white&color=2bbc8a)
 
 ### Connected Ecosystem
 [![Main Website](https://img.shields.io/badge/Main_Website-shehansanjula.github.io-1E1E1E?style=flat&logo=googlechrome&logoColor=1EBBA3)](https://shehansanjula.github.io/)

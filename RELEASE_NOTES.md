@@ -1,3 +1,13 @@
+# Release Notes: v1.0.1 - 2027 Stable 🚀
+
+## ✨ Refinements & Polish
+
+### 🛠️ Highlights
+- Subtle UI polish and visual adjustments.
+- Minor content and presentation updates.
+
+---
+
 # Release Notes: v1.0 - 2027 Stable 🚀
 
 ## 🎨 Unified Portfolio Design
